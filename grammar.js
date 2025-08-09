@@ -27,10 +27,7 @@ module.exports = grammar({
         $.assignment,
         $.assert_stmt,
         $.expression_stmt,
-        $.empty_stmt,
       ),
-
-    empty_stmt: ($) => ";",
 
     import_stmt: ($) =>
       seq(
