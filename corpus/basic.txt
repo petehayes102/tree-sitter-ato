@@ -1,0 +1,22 @@
+===============================
+Module, let, assert
+===============================
+module my_mod {
+  # one-line comment
+  let x = 5
+  assert x > 0
+}
+---
+(source_file
+  (module_decl
+    name: (identifier)
+    (block
+      (comment)
+      (let_stmt
+        name: (identifier)
+        (number))
+      (assert_stmt
+        (binary_expression
+          left: (identifier)
+          operator: ">"
+          right: (number))))))

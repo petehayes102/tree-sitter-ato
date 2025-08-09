@@ -1,0 +1,5 @@
+module hello {
+  # quick sanity
+  let voltage = 3.3
+  assert voltage > 0
+}

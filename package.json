@@ -1,0 +1,14 @@
+{
+  "name": "tree-sitter-ato",
+  "version": "0.1.0",
+  "description": "Tree-sitter grammar for the Ato (Atopile) language",
+  "private": true,
+  "devDependencies": {
+    "tree-sitter-cli": "^0.22.6"
+  },
+  "scripts": {
+    "generate": "tree-sitter generate",
+    "test": "tree-sitter test",
+    "parse": "tree-sitter parse examples/hello.ato"
+  }
+}
